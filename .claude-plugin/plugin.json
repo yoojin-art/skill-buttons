@@ -1,0 +1,1 @@
+{ "name": "skill-buttons", "version": "0.1.0", "description": "입력창 위에 카테고리별 스킬 버튼 모음. 누르면 스킬 호출 문장이 입력창에 들어간다.", "types": "./types/index.d.ts" }

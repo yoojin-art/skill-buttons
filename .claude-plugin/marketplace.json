@@ -1,0 +1,5 @@
+{
+  "name": "skill-buttons",
+  "owner": { "name": "skill-buttons" },
+  "plugins": [{ "name": "skill-buttons", "source": "./" }]
+}
